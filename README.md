@@ -26,7 +26,7 @@ Built on LlamaIndex, Chroma and LiteLLM. The first domain profile is energy.
 
 ## Pretraining GPT-2, twice
 
-I trained GPT-2 124M from scratch on 10 billion tokens, on a single H100.
+I trained GPT-2 124M from scratch on 1 billion tokens, on a single H100.
 
 The first run was a reproduction. No changes, no cleverness, just getting a known result to land where it was supposed to. That step is easy to skip and expensive to skip, because if you modify an architecture without a baseline you trust, you can't attribute the difference to anything. You just have two numbers and a story.
 
