@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-# i am  Yash Madelwar
+# i am  Yash Madelwa
 
 I make systems more efficient. First on factory floors, now in models.
 
